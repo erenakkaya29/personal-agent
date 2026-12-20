@@ -1,0 +1,14 @@
+[project]
+name = "personal-agent"
+version = "0.1.0"
+description = "Turkish CLI assistant with tool calling and SQLite memory"
+readme = "README.md"
+authors = [
+    { name = "Eren Akkaya" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.5",
+    "openai>=3.63.0",
+    "python-dotenv>=1.2.4",
+]

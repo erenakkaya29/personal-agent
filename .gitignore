@@ -1,0 +1,9 @@
+.env*
+!.env.example
+*.db*
+*.sqlite*
+*.log
+.venv/
+.vscode/
+__pycache__/
+*.pyc
